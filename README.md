@@ -40,7 +40,7 @@ A aplicação compara a data do próximo contato com a data atual. Se a data for
 
 | Evidência                                                                                                    | O que mostra                                                                                               |
 | ------------------------------------------------------------------------------------------------------------ | ---------------------------------------------------------------------------------------------------------- |
-| [Dashboard](/Users/marcel_gonzales/Desktop/TRABALHO OUTSYSTEM/Trabalho PropostaEmDia/Dashboard.png)          | Quatro propostas, dois contatos atrasados, valor total de R$ 140.150,00, linha do tempo e avisos de prazo. |
+| [Dashboard](https://github.com/marcelvitorino/Trabalho-PropostaEmDia/blob/main/Dashboard.png)          | Quatro propostas, dois contatos atrasados, valor total de R$ 140.150,00, linha do tempo e avisos de prazo. |
 | [Nova Proposta](https://github.com/marcelvitorino/Trabalho-PropostaEmDia/blob/main/Cadastro_de_Proposta.png) | Formulário preenchido com o status **Aberta**.                                                             |
 | [Novo Cliente](https://github.com/marcelvitorino/Trabalho-PropostaEmDia/blob/main/Cadastro_de_Cliente.png)   | Campo obrigatório **Nome** e botão **Salvar Cliente**.                                                     |
 
