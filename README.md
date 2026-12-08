@@ -14,11 +14,11 @@ Aplicação acadêmica em OutSystems 11 para acompanhar propostas comerciais B2B
 
 ## Arquitetura e dados
 
-| Módulo | Responsabilidade |
-|---|---|
-| `PropostaEmDia_EndUser` | Interface Reactive Web, formulários, validação, dashboard e linha do tempo. |
-| `PropostaEmDia_Core` | Entidades e operações de persistência, incluindo `SalvarCliente` e `SalvarProposta`. |
-| `PropostaEmDia_StyleGuide` | Tema e recursos visuais compartilhados na base de interface. |
+| Módulo                     | Responsabilidade                                                                     |
+| -------------------------- | ------------------------------------------------------------------------------------ |
+| `PropostaEmDia_EndUser`    | Interface Reactive Web, formulários, validação, dashboard e linha do tempo.          |
+| `PropostaEmDia_Core`       | Entidades e operações de persistência, incluindo `SalvarCliente` e `SalvarProposta`. |
+| `PropostaEmDia_StyleGuide` | Tema e recursos visuais compartilhados na base de interface.                         |
 
 Cada registro de `Proposta` referencia um `Cliente` por `ClienteId` e um registro da entidade estática `PropostaStatus` por `StatusId`. Um cliente pode ter várias propostas. O atributo `Valor` é do tipo Decimal e mantém os centavos para os cálculos.
 
@@ -38,10 +38,10 @@ A aplicação compara a data do próximo contato com a data atual. Se a data for
 
 ## Capturas de tela
 
-| Evidência | O que mostra |
-|---|---|
-| [Dashboard](/Users/marcel_gonzales/Desktop/TRABALHO OUTSYSTEM/Trabalho PropostaEmDia/Dashboard.png) | Quatro propostas, dois contatos atrasados, valor total de R$ 140.150,00, linha do tempo e avisos de prazo. |
-| [Nova Proposta](https://chatgpt.com/library?file_id=libfile_81c7d1d01ef081919e4dbcb19df64a67&account_id=personal) | Formulário preenchido com o status **Aberta**. |
-| [Novo Cliente](https://chatgpt.com/library?file_id=libfile_8a4960c43dc08191ab2f25e3bf675f89&account_id=personal) | Campo obrigatório **Nome** e botão **Salvar Cliente**. |
+| Evidência                                                                                                    | O que mostra                                                                                               |
+| ------------------------------------------------------------------------------------------------------------ | ---------------------------------------------------------------------------------------------------------- |
+| [Dashboard](/Users/marcel_gonzales/Desktop/TRABALHO OUTSYSTEM/Trabalho PropostaEmDia/Dashboard.png)          | Quatro propostas, dois contatos atrasados, valor total de R$ 140.150,00, linha do tempo e avisos de prazo. |
+| [Nova Proposta](https://github.com/marcelvitorino/Trabalho-PropostaEmDia/blob/main/Cadastro_de_Proposta.png) | Formulário preenchido com o status **Aberta**.                                                             |
+| [Novo Cliente](https://github.com/marcelvitorino/Trabalho-PropostaEmDia/blob/main/Cadastro_de_Cliente.png)   | Campo obrigatório **Nome** e botão **Salvar Cliente**.                                                     |
 
 Use dados fictícios nos testes do ambiente acadêmico.
